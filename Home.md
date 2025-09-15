@@ -1,1 +1,1 @@
-Welcome to the Rutinia-1.0 wiki!
+Bienvenidos a la wiki de Rutinia
