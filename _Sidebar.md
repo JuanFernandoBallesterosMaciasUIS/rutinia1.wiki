@@ -1,2 +1,3 @@
 # Especificaciones del proyecto
 [Planteamiento del problema](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Planteamiento-del-proyecto)
+[Especificación de requerimientos del sistema](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Especificaci%C3%B3n-de-requerimientos-del-sistema)
