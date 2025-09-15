@@ -29,3 +29,22 @@ En la actualidad, existe una creciente preocupación por el manejo del tiempo, e
 - Los datos del usuario deben almacenarse de forma segura.
 - El sistema debe ofrecer disponibilidad del 99% del tiempo.
 - Las notificaciones deben entregarse en tiempo real.
+
+# Evidencia de historias de usuario
+
+| Identificador de la historia | Rol                | Característica / Funcionalidad                                                                 | Razón / Resultado                                                                 |
+|------------------------------|--------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| HU-001                       | Como administrador | Necesito ingresar al sistema con mis credenciales de administrador                             | Para poder manejar todo el sistema con mayor comodidad                           |
+| HU-002                       | Como administrador | Necesito consultar los datos del usuario mediante un id o alguna propiedad identificativa      | Con la finalidad de poder acceder a los datos de un usuario                      |
+| HU-003                       | Como administrador | Necesito crear nuevos usuarios que entrarán al sistema                                         | Para poder simular cómo se comportan los usuarios en las diversas partes del sistema |
+| HU-004                       | Como administrador | Quiero gestionar notificaciones globales                                                       | Para mantener informados a los usuarios                                          |
+| HU-005                       | Como administrador | Necesito borrar los datos de los usuarios                                                      | Con la finalidad de poder eliminar datos que no sean necesarios                   |
+| HU-006                       | Como administrador | Necesito actualizar los datos de los usuarios que estén en el sistema                          | Con el objetivo de poder cambiar nombre, hábitos u otros datos                   |
+| HU-007                       | Como cliente       | Quiero registrarme e iniciar sesión en la aplicación                                           | Para tener un perfil personalizado                                               |
+| HU-008                       | Como cliente       | Quiero crear hábitos con opciones de frecuencia                                                | Para poder adaptarlos a mis necesidades                                          |
+| HU-009                       | Como cliente       | Quiero recibir recordatorios de mis hábitos                                                    | Para no olvidarlos                                                               |
+| HU-010                       | Como cliente       | Quiero visualizar mi progreso en gráficos y calendarios                                        | Para evaluar mi avance                                                            |
+| HU-011                       | Como cliente       | Quiero personalizar la interfaz (modo claro/oscuro)                                            | Para mayor comodidad visual                                                      |
+| HU-012                       | Como supervisor    | Necesito poder visualizar el progreso de los usuarios a mi cargo                               | Para poder hacer un seguimiento de sus hábitos y rutinas                         |
+| HU-013                       | Como supervisor    | Necesito poder ver estadísticas detalladas del cumplimiento de hábitos de un usuario           | Para analizar su desempeño y ofrecer retroalimentación                           |
+
