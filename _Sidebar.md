@@ -1,1 +1,1 @@
-Ejemplo
+# Especificaciones del proyecto
