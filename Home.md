@@ -1,7 +1,7 @@
 👋 Bienvenido a la Wiki de Rutinia
 
 ¡Hola y bienvenido/a al espacio de documentación de Rutinia! 🎯
-Este proyecto ha sido desarrollado como parte del curso de Ingeniería de Software I, con el objetivo de crear una aplicación de gestión de hábitos sencilla, práctica y motivadora.
+Este proyecto ha sido desarrollado como parte de un proyecto Universitario, con el objetivo de crear una aplicación de gestión de hábitos sencilla, práctica y motivadora.
 
 En esta wiki encontrarás:
 
