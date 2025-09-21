@@ -7,3 +7,5 @@
 # Como colaborar
 
 [Convención de nombres en commits](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Convenci%C3%B3n-de-nombres-para-commits)
+
+[Convención de nombres para ramas](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Convenci%C3%B3n-de-nombres-para-ramas)
