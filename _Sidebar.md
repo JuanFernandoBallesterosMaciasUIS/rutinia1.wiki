@@ -17,4 +17,4 @@
 [Documentacion APIs](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Documentaci%C3%B3n-API-en-spring-boot)
 
 # Backend Django
-
+[Documentación APIs](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Documentaci%C3%B3n-APIs-en-Django)
