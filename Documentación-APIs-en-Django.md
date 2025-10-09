@@ -10,6 +10,44 @@
 | `GET`  | `/api/habitos/{id}`     | Obtiene el detalle de un habito por **id**.  | `id` |
 | `DELETE` | `/api/habitos/{id}`        | Elimina un habito por **id**.  | `id` |
 
+### GET
+#### Filtros disponibles
+
+
+Parámetro | Tipo | Ejemplo | Descripción
+-- | -- | -- | --
+usuario | string (ObjectId) | ?usuario=68e7259351dcc0080349c7ad | Filtra por el ID del usuario creador.
+categoria | string (ObjectId) | ?categoria=68e732f915dc2b12c9d47b91 | Filtra por la categoría del hábito.
+dificultad | string | ?dificultad=alta | Filtra por nivel de dificultad.
+tipo_frecuencia | string | ?frecuencia=semanal | Filtra por tipo de frecuencia (diaria, semanal, mensual, etc.).
+publico | boolean | ?publico=true | Muestra solo hábitos públicos o privados.
+activo | boolean | ?activo=true | Filtra hábitos activos o inactivos.
+nombre | string | ?nombre=leer | Filtra por coincidencia parcial en el nombre del hábito.
+
+#### Ordenamiento
+
+Parámetro | Ejemplo | Descripción
+-- | -- | --
+ordering=nombre | ?ordering=nombre | Ordena alfabéticamente por nombre.
+ordering=-fecha_inicio | ?ordering=-fecha_inicio | Ordena por fecha de inicio descendente.
+ordering=dificultad | ?ordering=dificultad | Ordena por nivel de dificultad ascendente.
+ordering=tipo_frecuencia | ?ordering=tipo_frecuencia | Ordena por frecuencia (alfabéticamente).
+
+*Listar los hábitos activos de un usuario, ordenados por fecha:*
+```
+GET http://localhost:8000/api/habitos/?usuario=68e7259351dcc0080349c7ad&activo=true&ordering=-fecha_inicio
+```
+
+*Buscar hábitos públicos de dificultad media:*
+```
+GET http://localhost:8000/api/habitos/?publico=true&dificultad=media
+```
+
+*Filtrar por categoría y ordenar alfabéticamente:*
+```
+GET http://localhost:8000/api/habitos/?categoria=68e732f915dc2b12c9d47b91&ordering=nombre
+```
+
 ### PUT
 #### Ejemplo del endpoint
 ```
