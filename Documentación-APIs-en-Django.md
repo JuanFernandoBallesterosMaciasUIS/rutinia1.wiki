@@ -5,6 +5,7 @@
 | Método | Ruta                          | Descripción                                   | Parámetros |
 |-------:|-------------------------------|-----------------------------------------------|------------|
 | `PUT`  | `/api/habitos/{id}`              | Actualiza un habito existente.               | Body JSON |
+| `PATCH`  | `/api/habitos/{id}`              | Actualiza un habito existente sin tener que pasar todos los atributos.               | Body JSON |
 | `POST` | `/api/habitos/`              | Crea un nuevo habito.                        | Body JSON |
 | `GET`  | `/api/habitos/`          | Lista todos los usuarios | |
 | `GET`  | `/api/habitos/{id}`     | Obtiene el detalle de un habito por **id**.  | `id` |
@@ -118,11 +119,23 @@ PUT http://localhost:8000/api/usuarios/652fbef2c8d4a1b7b83456a1/
     "categoria": "68e6b0528c3821fb9d9eb1c8"
 }
 ```
-
+### PATCH
+#### Ejemplo del endpoint
+```
+PATCH http://localhost:8000/api/habitos/68e6fba3ee633b7ba257d519/
+```
+#### Ejemplo de body valido
+```
+{
+  "nombre": "Leer",
+  "descripcion": "Leer 50 páginas diarias",
+  "frecuencia": "diaria"
+}
+```
 ### POST
 #### Ejemplo del endpoint
 ```
-POST http://localhost:8000/api/usuarios/652fbef2c8d4a1b7b83456a1/
+POST http://localhost:8000/api/habitos/652fbef2c8d4a1b7b83456a1/
 ```
 > Cabe aclarar que es necesario incluir el object id en la url del endpoint para poder hacer un PUT
 
