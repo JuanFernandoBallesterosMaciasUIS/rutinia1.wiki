@@ -18,3 +18,6 @@
 
 # Backend Django
 [Documentación APIs](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Documentaci%C3%B3n-APIs-en-Django)
+
+# Informes
+[Análisis de Atributos Faltantes en el Backend ‐ 11 10 2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/An%C3%A1lisis-de-Atributos-Faltantes-en-el-Backend-%E2%80%90-11-10-2025)
