@@ -221,5 +221,5 @@ class HabitoSerializer(DocumentSerializer):
 
 ---
 
-**Fecha:** 11 de enero de 2025  
+**Fecha:** 11 de octubre de 2025  
 **Autor:** Juan Fernando ballesteros macias
