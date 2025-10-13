@@ -29,6 +29,9 @@
 [Ejemplos Completos de JSON para Crear Hábitos](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Ejemplos-Completos-de-JSON-para-Crear-H%C3%A1bitos)
 
 # Informes
+
+[Solución de Problemas ‐ Pantalla en Blanco 11‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Soluci%C3%B3n-de-Problemas-%E2%80%90-Pantalla-en-Blanco-11%E2%80%9010%E2%80%902025)
+
 [Análisis de Atributos Faltantes en el Backend ‐ 11 10 2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/An%C3%A1lisis-de-Atributos-Faltantes-en-el-Backend-%E2%80%90-11-10-2025)
 
 [Correcciones Realizadas ‐ Dashboard de Progreso 12‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Correcciones-Realizadas-%E2%80%90-Dashboard-de-Progreso-12%E2%80%9010%E2%80%902025)
