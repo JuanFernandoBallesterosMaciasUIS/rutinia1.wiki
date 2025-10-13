@@ -18,6 +18,8 @@
 
 # Backend spring boot
 
+[Configuración de CORS para Django](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Configuraci%C3%B3n-de-CORS-para-Django)
+
 [Documentacion APIs](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Documentaci%C3%B3n-API-en-spring-boot)
 
 # Backend Django
