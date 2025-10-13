@@ -18,11 +18,12 @@
 
 # Backend spring boot
 
-[Configuración de CORS para Django](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Configuraci%C3%B3n-de-CORS-para-Django)
-
 [Documentacion APIs](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Documentaci%C3%B3n-API-en-spring-boot)
 
 # Backend Django
+
+[Configuración de CORS](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Configuraci%C3%B3n-de-CORS-para-Django)
+
 [Documentación APIs](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Documentaci%C3%B3n-APIs-en-Django)
 
 [Ejemplos Completos de JSON para Crear Hábitos](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Ejemplos-Completos-de-JSON-para-Crear-H%C3%A1bitos)
