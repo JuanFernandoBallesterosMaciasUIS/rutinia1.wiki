@@ -28,6 +28,10 @@
 
 [Ejemplos Completos de JSON para Crear Hábitos](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Ejemplos-Completos-de-JSON-para-Crear-H%C3%A1bitos)
 
+# Frontend REACT
+
+[Funcionalidad de Edición de Hábitos](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Funcionalidad-de-Edici%C3%B3n-de-H%C3%A1bitos)
+
 # Informes
 
 [Solución de Problemas ‐ Pantalla en Blanco 11‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Soluci%C3%B3n-de-Problemas-%E2%80%90-Pantalla-en-Blanco-11%E2%80%9010%E2%80%902025)
