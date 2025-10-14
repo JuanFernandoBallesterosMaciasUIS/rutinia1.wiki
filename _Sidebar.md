@@ -41,3 +41,5 @@
 [Correcciones Realizadas ‐ Dashboard de Progreso 12‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Correcciones-Realizadas-%E2%80%90-Dashboard-de-Progreso-12%E2%80%9010%E2%80%902025)
 
 [Nuevas Funcionalidades ‐ Dashboard de Progreso 12‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Nuevas-Funcionalidades-%E2%80%90-Dashboard-de-Progreso-12%E2%80%9010%E2%80%902025)
+
+[Animaciones frontend Animaciones de Autenticación ‐ Rutinia 13‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Animaciones-de-Autenticaci%C3%B3n)
