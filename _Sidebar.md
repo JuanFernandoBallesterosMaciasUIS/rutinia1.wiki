@@ -32,6 +32,8 @@
 
 [Funcionalidad de Edición de Hábitos](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Funcionalidad-de-Edici%C3%B3n-de-H%C3%A1bitos)
 
+[Animaciones frontend Animaciones de Autenticación](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Animaciones-de-Autenticaci%C3%B3n)
+
 # Informes
 
 [Solución de Problemas ‐ Pantalla en Blanco 11‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Soluci%C3%B3n-de-Problemas-%E2%80%90-Pantalla-en-Blanco-11%E2%80%9010%E2%80%902025)
@@ -42,4 +44,4 @@
 
 [Nuevas Funcionalidades ‐ Dashboard de Progreso 12‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Nuevas-Funcionalidades-%E2%80%90-Dashboard-de-Progreso-12%E2%80%9010%E2%80%902025)
 
-[Animaciones frontend Animaciones de Autenticación ‐ Rutinia 13‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Animaciones-de-Autenticaci%C3%B3n)
+
