@@ -49,3 +49,5 @@
 [Calculo incorrecto de los dias totales 13-10-2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/C%C3%A1lculo-Incorrecto-de-D%C3%ADas-Totales-en-Progreso-Mensual-13%E2%80%9010%E2%80%902025)
 
 [Habitos semanales no aparecen en la sección del día 13-10-2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Habitos-semanales-no-aparecen-en-la-seccion-del-dia-13%E2%80%9010%E2%80%902025)
+
+[Habitos semanales y mensuales no se muestran bien](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/H%C3%A1bitos-del-D%C3%ADa-%E2%80%90-Semanales-y-Mensuales-no-aparecen-bien)
