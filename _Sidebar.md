@@ -38,6 +38,8 @@
 
 [Sistema login](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Sistema-de-Login-front)
 
+[Pagina bienvenida](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Estructura-B%C3%A1sica-de-P%C3%A1gina-de-Bienvenida-con-Rutas)
+
 # Informes
 
 [Solución de Problemas ‐ Pantalla en Blanco 11‐10‐2025](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Soluci%C3%B3n-de-Problemas-%E2%80%90-Pantalla-en-Blanco-11%E2%80%9010%E2%80%902025)
