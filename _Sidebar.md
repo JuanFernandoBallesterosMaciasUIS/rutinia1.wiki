@@ -32,7 +32,7 @@
 
 [Funcionalidad de Edición de Hábitos](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Funcionalidad-de-Edici%C3%B3n-de-H%C3%A1bitos)
 
-[Animaciones frontend Animaciones de Autenticación](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Animaciones-de-Autenticaci%C3%B3n)
+[Animaciones frontend](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Animaciones-de-Autenticaci%C3%B3n)
 
 # Informes
 
