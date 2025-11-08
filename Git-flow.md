@@ -1,5 +1,12 @@
 # Guía de Trabajo con Git Flow
 
+## Ramas Clave en Gitflow
+
+![Ramas clave](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*DP6lyl0o0IiHLmuJxYtGUQ.png)
+
+Figura creada por [davidregalado255.medium.com](https://davidregalado255.medium.com/qu%C3%A9-es-gitflow-36dc19b5b8ec)
+
+
 ## Introducción
 **Git Flow** es una estrategia de ramificación que organiza el ciclo de vida del desarrollo del software.  
 Permite manejar nuevas funcionalidades, versiones, correcciones y lanzamientos de forma ordenada y paralela.
