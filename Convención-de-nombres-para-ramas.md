@@ -3,6 +3,8 @@
 Para mantener el repositorio organizado, todas las ramas deben seguir
 estas convenciones de nombres.
 
+> Se recomienda leer [Git flow](https://github.com/JuanFernandoBallesterosMaciasUIS/rutinia1/wiki/Git-flow), para entender el flujo de trabajo y uso de ramas.
+
 ------------------------------------------------------------------------
 
 ## Reglas generales
