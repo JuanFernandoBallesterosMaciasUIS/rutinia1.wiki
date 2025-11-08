@@ -12,6 +12,8 @@
 
 [Convención de nombres para ramas](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Convenci%C3%B3n-de-nombres-para-ramas)
 
+[Git flow](https://github.com/JuanFernandoBallesterosMaciasUIS/rutinia1/wiki/Git-flow)
+
 # Como iniciar el proyecto
 
 [Instalación y configuración](https://github.com/JuanFernandoBallesterosMaciasUIS/Rutinia-1.0/wiki/Instalaci%C3%B3n-y-configuraci%C3%B3n)
